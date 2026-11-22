@@ -15,4 +15,7 @@ export const router = createBrowserRouter([
       { path: '*', element: <NotFound /> },
     ],
   },
-])
+], {
+  // Matches `base` in vite.config.js; strip the trailing slash for React Router
+  basename: import.meta.env.BASE_URL.replace(/\/$/, ''),
+})
