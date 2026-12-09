@@ -7,6 +7,7 @@ A small collection of personal calculators, built with Vite + React + React Rout
 | `/` | Home: links to every tool |
 | `/calories` | Daily calorie visualizer |
 | `/projection` | Money projection |
+| `/life-cal` | Life calendar (`?date=1990-01-15&sex=male&pop=korean-american` loads it filled in) |
 
 ## Development
 
